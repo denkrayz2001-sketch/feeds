@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30 08:53">
+<yml_catalog date="2026-11-30 17:53">
 <shop>
 <name>Еловсубмарин</name>
 <currencies><currency id="UAH" rate="1"/></currencies>
@@ -16700,7 +16700,7 @@
 <param name="Габарити в режимі кресла">184 х 53 х 63 см</param>
 <param name="Кут повороту коліс">360°</param>
 </offer>
-<offer id="rz04918bf47cd6f7" available="true">
+<offer id="rz04918bf47cd6f7" available="false">
 <price>5614</price>
 <price_old>6500</price_old>
 <currencyId>UAH</currencyId>
@@ -16710,7 +16710,7 @@
 <picture>https://opt-drop.com/storage/products/portatyvnaia-zariadnaia-stantsyia-powerbank-60000-mah-pd-65w-22.5w-s-dc-vykhodom-led-fonar-52116302823229_11c37cfdfb.jpg</picture>
 <vendor>Без бренда</vendor>
 <article>PD65Top</article>
-<stock_quantity>100</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Мощный повербанк PowerBank 60000 mAh 65W PD для ноутбука смартфона роутера DC выходом 100W металлическим корпусом цифровым дисплеем и LED фонариком черный</name>
 <name_ua>Потужний повербанк PowerBank 60000 mAh 65W PD для ноутбука смартфона роутера DC виходом 100W металевим корпусом цифровим дисплеєм та LED ліхтариком чорний</name_ua>
 <description><![CDATA[<div>  <div><span><strong>Повербанк для ноутбука PowerBank 60000 mAh 65W PD DC-выход</strong></span></div>  </div>  <p>Этот <strong>мощный повербанк</strong> является идеальным решением для тех, кто нуждается в энергонезависимости в любых условиях. Благодаря внушительной емкости <strong>60000 mAh</strong>, вы сможете многократно заряжать свои гаджеты. Модель поддерживает стандарт <strong>Power Delivery 65W</strong>, что позволяет быстро питать даже современные ноутбуки. Наличие <strong>DC-выхода до 100W</strong> расширяет возможности использования устройства для роутеров и камер. Встроенный фонарик и удобная ручка делают его незаменимым помощником во время блэкаутов.</p>  <p>Устройство разработано <strong>длительного питания</strong> ноутбуков, планшетов и смартфонов вдали от розетки. Оно позволяет поддерживать работу <strong>Wi-Fi роутеров</strong> и камер видеонаблюдения через специальный DC-выход. Повербанк подходит для использования в офисе, дома во время отключения света или в длительных поездках. Это универсальный энергоблок для профессиональной техники и осветительных приборов.</p>  <span><strong>Особенности</strong></span>  <ul>  <li><strong>Емкость 60000 mAh</strong> — огромный запас энергии для всех гаджетов</li>  <li><strong>USB-C PD 65W</strong> — скоростная зарядка совместимых ноутбуков</li>  <li><strong>DC выход 100W</strong> — прямое питание роутеров и спецтехники</li>  <li><strong>Цифровой дисплей</strong> — точное отслеживание уровня заряда в процентах</li>  <li><strong>Металлический корпус</strong> — повышенная прочность и отвод тепла</li>  <li><strong>LED фонарь</strong> — встроенный источник света для аварийных ситуаций</li>  <li><strong>USB-A 22.5W</strong> — поддержка протоколов быстрой зарядки смартфонов</li>  </ul>  <span><strong>Характеристики</strong></span>  <ul>  <li><strong>Емкость:</strong> 60000 мА/ч</li>  <li><strong>Мощность USB-C:</strong> 65 Вт (PD)</li>  <li><strong>Мощность DC:</strong> до 100 Вт</li>  <li><strong>Мощность USB-A:</strong> 22.5 Вт</li>  <li><strong>Материал корпуса:</strong> Металл</li>  <li><strong>Тип аккумулятора:</strong> Li-Ion</li>  <li><strong>Вес:</strong> 1870 г</li>  <li><strong>Дисплей:</strong> Цифровой</li>  </ul>  <span><strong>Для чего подходит</strong></span>  <ul>  <li>Зарядка ноутбуков (PD)</li>  <li>Питание Wi-Fi роутеров</li>  <li>Зарядка смартфонов и планшетов</li>  <li>Питание камер наблюдения</li>  <li>Аварийное освещение</li>  <li>Использование в кемпинге</li>  </ul><span><strong>Комплектация</strong></span><ul><li>Повербанк для ноутбука PD65</li></ul>]]></description>
