@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-08 19:42">
+<yml_catalog date="2026-12-10 09:24">
 <shop>
 <name>Nexura</name>
 <currencies><currency id="UAH" rate="1"/></currencies>
@@ -6701,7 +6701,7 @@
 <param name="Колір корпусу">Сріблястий</param>
 <param name="Колір">Сріблястий</param>
 </offer>
-<offer id="rz7d194fce3ba007" available="true">
+<offer id="rz7d194fce3ba007" available="false">
 <price>1968</price>
 <price_old>2200</price_old>
 <currencyId>UAH</currencyId>
@@ -6715,7 +6715,7 @@
 <picture>https://images.prom.ua/5394378944_w1280_h640_naduvnaya-krovat-so.jpg</picture>
 <vendor>Intex</vendor>
 <article>67766</article>
-<stock_quantity>100</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Надувная кровать Intex 67766 191х99х33 см со встроенным электрическим насосом</name>
 <name_ua>Надувне ліжко Intex 67766 191х99х33 см з вбудованим електричним насосом</name_ua>
 <description><![CDATA[<div>
