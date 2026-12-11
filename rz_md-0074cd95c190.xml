@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-10 17:44">
+<yml_catalog date="2026-12-11 23:23">
 <shop>
 <name>Мидория</name>
 <currencies><currency id="UAH" rate="1"/></currencies>
@@ -28802,7 +28802,7 @@
 <param name="Максимальна потужність">3000 Вт</param>
 <param name="Охолодження">Активне (вентилятор)</param>
 </offer>
-<offer id="rzff453438c3c409" available="true">
+<offer id="rzff453438c3c409" available="false">
 <price>2178</price>
 <price_old>2400</price_old>
 <currencyId>UAH</currencyId>
@@ -28814,7 +28814,7 @@
 <picture>https://opt-drop.com/storage/products/copy_preobrazovatel-5-core-2000w-12v-un-3057-avtomobylnyi-ynvertor-12v-220v-2000w-s-usb-37062618337406_e2034aff77.png</picture>
 <vendor>Power Inverter</vendor>
 <article>2051838</article>
-<stock_quantity>100</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Инвертор Power Inverter 2000W 12V-220V преобразователь напряжения Серебристый 2051838</name>
 <name_ua>Інвертор Power Inverter 2000W 12V-220V перетворювач напруги Сріблястий 2051838</name_ua>
 <description><![CDATA[<div>
