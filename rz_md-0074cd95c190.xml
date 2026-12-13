@@ -30650,7 +30650,7 @@
 <param name="Активація світіння">природне або штучне освітлення</param>
 <param name="Живлення">не потребує</param>
 </offer>
-<offer id="rz7b6c5862c31aea" available="true">
+<offer id="rz7b6c5862c31aea" available="false">
 <price>865</price>
 <price_old>1000</price_old>
 <currencyId>UAH</currencyId>
@@ -30662,7 +30662,7 @@
 <picture>https://opt-drop.com/storage/products/seryi-detskyi-svetiashcheisia-pled-180180-sm-miahkyi-pled-yz-mykrofybry-so-svetootrazhaiushchym-uzorom-68446671320676_6d5bc88ce0.png</picture>
 <vendor>Без бренда</vendor>
 <article>VEN0510/1</article>
-<stock_quantity>100</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Детский плед светящийся в темноте 180х180 см микрофибра серый VEN0510/1</name>
 <name_ua>Дитячий плед що світиться в темряві 180х180 см мікрофібра сірий VEN0510/1</name_ua>
 <description><![CDATA[<div>
