@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-16 09:10">
+<yml_catalog date="2026-12-16 17:43">
 <shop>
 <name>Еловсубмарин</name>
 <currencies><currency id="UAH" rate="1"/></currencies>
@@ -9140,7 +9140,7 @@
 <param name="Кількість кишень">1</param>
 <param name="Місткість завантажувальної кишені">300 шт.</param>
 </offer>
-<offer id="rzfd0cb15063b920" available="true">
+<offer id="rzfd0cb15063b920" available="false">
 <price>4615</price>
 <price_old>5500</price_old>
 <currencyId>UAH</currencyId>
@@ -9151,7 +9151,7 @@
 <picture>https://opt-drop.com/storage/products/mahnytola-bm-mate-9-pro-4-core-avtomahnytola-s-sensornym-dyspleem-9-mahnytola-dlia-avto-s-gps-y-bt-41393409227682_19e360d3a7.png</picture>
 <vendor>Без бренда</vendor>
 <article>224-BM-Mate9ProTop</article>
-<stock_quantity>100</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Автомагнитола BM-Mate 9 Pro 2 DIN Android 13 9 дюймов 2/32 ГБ 4x45 Вт CarPlay Android Auto GPS Wi-Fi Bluetooth с сенсорным дисплеем 1280x720 и поддержкой камеры AHD черная</name>
 <name_ua>Автомагнітола BM-Mate 9 Pro 2 DIN Android 13 9 дюймів 2/32 ГБ 4x45 Вт CarPlay Android Auto GPS Wi-Fi Bluetooth з сенсорним дисплеєм 1280x720 та підтримкою камери AHD чорна</name_ua>
 <description><![CDATA[<div>  <div><span><strong>Мультимедийная автомагнитола BM-Mate 9 Pro Android 13 (2/32 ГБ, 9 дюймов, CarPlay, Android Auto)</strong></span></div>  </div>  <p>Современная <strong>автомагнитола 2 din</strong> BM-Mate 9 Pro превращает каждую поездку в комфортное путешествие. Устройство оснащено большим <strong>9-дюймовым сенсорным экраном</strong> с разрешением 1280×720 пикселей и работает под управлением быстрой ОС <strong>Android 13</strong>. Благодаря 4-ядерному процессору и 2 ГБ оперативной памяти система мгновенно откликается на команды. Встроенные модули <strong>CarPlay и Android Auto</strong> позволяют легко синхронизировать ваш смартфон.</p>  <span><strong>Особенности</strong></span>  <ul>  <li><strong>Дисплей 9 дюймов</strong> — сенсорный экран с разрешением 1280×720 пикселей</li>  <li><strong>ОС Android 13</strong> — современная операционная система с поддержкой приложений</li>  <li><strong>Память 2/32 ГБ</strong> — 4-ядерный процессор и стабильная работа системы</li>  <li><strong>CarPlay и Android Auto</strong> — удобная синхронизация со смартфонами</li>  <li><strong>Камера AHD</strong> — поддержка подключения камеры заднего вида</li>  <li><strong>Обработка звука ASP</strong> — настройка эквалайзера и усиление басов</li>  <li><strong>RGB-подсветка</strong> — стильная многоцветная подсветка кнопок</li>  <li><strong>Беспроводная связь</strong> — встроенные модули GPS, Wi-Fi и Bluetooth</li>  </ul>  <span><strong>Характеристики</strong></span>  <ul>  <li><strong>Типоразмер:</strong> 2 DIN</li>  <li><strong>Операционная система:</strong> Android 13</li>  <li><strong>Процессор:</strong> 4-ядерный</li>  <li><strong>Оперативная память:</strong> 2 ГБ</li>  <li><strong>Встроенная память:</strong> 32 ГБ</li>  <li><strong>Диагональ экрана:</strong> 9 дюймов</li>  <li><strong>Разрешение:</strong> 1280×720</li>  <li><strong>Выходная мощность:</strong> 4×45 Вт</li>  <li><strong>Интерфейсы:</strong> USB, SD, RCA, GPS, Wi-Fi, Bluetooth</li>  </ul>  <span><strong>Для чего подходит</strong></span>  <ul>  <li>Для воспроизведения музыки в форматах MP3, WAV, WMA и FLAC</li>  <li>Для просмотра видеофайлов AVI, DivX и фотографий JPEG</li>  <li>Для использования GPS-навигации с онлайн и офлайн картами</li>  <li>Для безопасной парковки при подключении AHD камеры заднего вида</li>  </ul><span><strong>Комплектация</strong></span><ul><li>Автомагнитола 224-BM-Mate9Pro</li></ul>]]></description>
