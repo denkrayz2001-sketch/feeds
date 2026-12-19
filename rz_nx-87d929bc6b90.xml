@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-19 13:44">
+<yml_catalog date="2026-12-19 15:58">
 <shop>
 <name>Nexura</name>
 <currencies><currency id="UAH" rate="1"/></currencies>
@@ -9468,7 +9468,7 @@
 <param name="Швидкість повітряного потоку">400</param>
 <param name="Кількість швидкостей">2</param>
 </offer>
-<offer id="rz66a0e5d044ca6e" available="true">
+<offer id="rz66a0e5d044ca6e" available="false">
 <price>1249</price>
 <price_old>1400</price_old>
 <currencyId>UAH</currencyId>
@@ -9483,7 +9483,7 @@
 <picture>https://images.prom.ua/7684221153_w1280_h640_muzykalnyj-trenazher-dlya.jpg</picture>
 <vendor>Без бренда</vendor>
 <article>GT-608</article>
-<stock_quantity>100</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Музыкальный тренажер для бокса GT-608 настенный с RGB-подсветкой и перчатками Черный</name>
 <name_ua>Музичний тренажер для боксу GT-608 настінний з RGB-підсвіткою та рукавичками Чорний</name_ua>
 <description><![CDATA[<div>
@@ -14244,7 +14244,7 @@
 <param name="Высота">46 мм</param>
 <param name="Колір">Червоний з сірим</param>
 </offer>
-<offer id="rz6071c10968b19c" available="true">
+<offer id="rz6071c10968b19c" available="false">
 <price>1249</price>
 <price_old>1400</price_old>
 <currencyId>UAH</currencyId>
@@ -14259,7 +14259,7 @@
 <picture>https://images.prom.ua/7684208500_w1280_h640_nastennaya-bokserskaya-mishen.jpg</picture>
 <vendor>Без бренда</vendor>
 <article>GT-608</article>
-<stock_quantity>100</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Боксерская подушка GT-608 настенная музыкальная с Bluetooth 40×40×10 см Черная</name>
 <name_ua>Боксерська подушка GT-608 настінна музична з Bluetooth 40×40×10 см Чорна</name_ua>
 <description><![CDATA[<div>
