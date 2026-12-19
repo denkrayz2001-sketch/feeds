@@ -8984,7 +8984,7 @@
 <param name="Колір корпусу">Нержавіюча сталь</param>
 <param name="Діаметр завантажувальної трубки">68 мм</param>
 </offer>
-<offer id="rz801e4e0406ae67" available="true">
+<offer id="rz801e4e0406ae67" available="false">
 <price>2149</price>
 <price_old>2400</price_old>
 <currencyId>UAH</currencyId>
@@ -8999,7 +8999,7 @@
 <picture>https://images.prom.ua/7325799054_w1280_h640_akkumulyatornaya-minipila-dewalt.jpg</picture>
 <vendor>DeWalt</vendor>
 <article>5479</article>
-<stock_quantity>100</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Аккумуляторная цепная пила DeWalt DCM16 шина 200 мм 48V 6Ah 5479</name>
 <name_ua>Акумуляторна ланцюгова пила DeWalt DCM16 шина 200 мм 48V 6Ah 5479</name_ua>
 <description><![CDATA[<div>
