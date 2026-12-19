@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-19 08:21">
+<yml_catalog date="2026-12-19 13:44">
 <shop>
 <name>Мидория</name>
 <currencies><currency id="UAH" rate="1"/></currencies>
@@ -8214,7 +8214,7 @@
 <param name="Кут нахилу підошви">±45°</param>
 <param name="Режими маятникового ходу">3</param>
 </offer>
-<offer id="rzf02183d5bf7ff5" available="true">
+<offer id="rzf02183d5bf7ff5" available="false">
 <price>2680</price>
 <price_old>3000</price_old>
 <currencyId>UAH</currencyId>
@@ -8231,7 +8231,7 @@
 <picture>https://content.rozetka.com.ua/goods/images/original/693074326.jpg</picture>
 <vendor>Midori</vendor>
 <article>MJ-134Top</article>
-<stock_quantity>100</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Аккумуляторная циркулярная пила Midori Japan MJ-134 21 В 185 мм MJ-134</name>
 <name_ua>Акумуляторна циркулярна пила Midori Japan MJ-134 21 В 185 мм MJ-134</name_ua>
 <description><![CDATA[<div><div><span><strong>Аккумуляторная циркулярная пила Midori Japan MJ-134 21V диск 185 мм</strong></span></div></div><p>Данный инструмент разработан для быстрого и точного <strong>распила древесины</strong>, фанеры, ДСП и полимерных материалов. Модель MJ-134 эффективно выполняет как продольные, так и <strong>поперечные резы</strong>. Благодаря автономности она станет незаменимым помощником при кровельных работах, строительстве каркасных конструкций и ремонте в местах без электросети.</p><span><strong>Особенности</strong></span><ul><li><strong>Глубина пропила 65 мм</strong> позволяет работать с толстыми досками под прямым углом.</li><li><strong>Два Li-Ion аккумулятора</strong> емкостью 4 А·ч обеспечивают длительное время работы.</li><li><strong>Регулировка угла 45°</strong> для выполнения сложных косых соединений с глубиной до 45 мм.</li><li><strong>Боковая направляющая</strong> в комплекте помогает поддерживать идеальную линию разреза.</li><li><strong>Отвод пыли</strong> через специальный адаптер сохраняет чистоту рабочей зоны.</li><li><strong>Твердосплавные диски</strong> на 24 зуба обеспечивают стойкость к износу.</li><li><strong>Корпус с антискольжением</strong> повышает безопасность и комфорт оператора.</li></ul><span><strong>Технические характеристики</strong></span><ul><li><strong>Бренд:</strong> Midori</li><li><strong>Модель:</strong> MJ-134</li><li><strong>Напряжение:</strong> 21 В</li><li><strong>Тип аккумулятора:</strong> Li-Ion</li><li><strong>Емкость АКБ:</strong> 4.0 А·ч</li><li><strong>Обороты:</strong> 3900 об/мин</li><li><strong>Диаметр диска:</strong> 185 мм</li><li><strong>Глубина реза 90°:</strong> 65 мм</li><li><strong>Глубина реза 45°:</strong> 45 мм</li><li><strong>Количество зубьев:</strong> 24</li><li><strong>Страна-производитель:</strong> Китай</li></ul><span><strong>Для чего подходит</strong></span><ul><li>Продольный раскрой древесины</li><li>Торцевание досок и брусьев</li><li>Работа с листовыми материалами (ДСП, OSB)</li><li>Резка термопластов и пластика</li><li>Монтажные работы на высоте</li></ul><span><strong>Комплектация</strong></span><ul><li>Аккумуляторная циркулярная пила Midori Japan MJ-134</li><li>Пильный диск 185 мм — 2 шт.</li><li>Боковая направляющая</li><li>Монтажный ключ</li><li>Аккумулятор Li-Ion 21 В 4.0 Ah — 2 шт.</li><li>Зарядное устройство</li><li>Инструкция</li><li>Заводская упаковка</li></ul>]]></description>
