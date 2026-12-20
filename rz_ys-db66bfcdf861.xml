@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-19 08:21">
+<yml_catalog date="2026-12-20 08:22">
 <shop>
 <name>Еловсубмарин</name>
 <currencies><currency id="UAH" rate="1"/></currencies>
@@ -16782,7 +16782,7 @@
 <param name="Кут поперечного упору">+/- 60°</param>
 <param name="Робоча висота">850 мм</param>
 </offer>
-<offer id="rz84d016309cd678" available="true">
+<offer id="rz84d016309cd678" available="false">
 <price>11197</price>
 <price_old>13000</price_old>
 <currencyId>UAH</currencyId>
@@ -16796,7 +16796,7 @@
 <picture>https://opt-drop.com/storage/products/32870454719129_207aa7475e.png</picture>
 <vendor>Nectronix</vendor>
 <article>Jam4667Top</article>
-<stock_quantity>100</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <name>Очки ночного видения Nectronix 4K цифровые 600м 850nm Jam4667 с AMOLED дисплеем 1.28 дюйма 5Х оптическим и 8Х цифровым приближением металлическим креплением Wilcox L4G24 на шлем для наблюдения</name>
 <name_ua>Окуляри нічного бачення Nectronix 4K цифрові 600м 850nm Jam4667 з AMOLED дисплеєм 1.28 дюйма 5Х оптичним та 8Х цифровим наближенням металевим кріпленням Wilcox L4G24 на шолом для спостереження</name_ua>
 <description><![CDATA[<div>  <div><span><strong>Очки ночного видения Nectronix 4K на шлем</strong></span></div>  </div>  <p><strong>Очки ночного видения Nectronix</strong> оснащены инфракрасной подсветкой с дальностью действия <strong>до 600 метров</strong> и длиной волны 850 nm. Прибор оборудован AMOLED дисплеем диагональю 1.28 дюйма с разрешением 416х416 пикселей. Модель поддерживает 5-кратное оптическое и 8-кратное цифровое приближение. Запись фото достигает 40 Мп, а видео фиксируется в формате <strong>4К (3840x2160)</strong> со звуком на карту micro SD до 256 Гб. В комплект входит металлическое крепление Wilcox L4G24 и адаптер DOVETAIL интерфейсом для установки на шлем.</p>  <p>Очки предназначены для ночного наблюдения, видео- и фотофиксации в темноте, ориентирования на местности и использования с тактическим шлемом во время выполнения специальных задач.</p>  <span><strong>Особенности</strong></span>  <ul>  <li><strong>Запись в 4К и 40 Мп</strong> — качественная фиксация видео со звуком и детализированных фото</li>  <li><strong>ИК подсветка до 600 м</strong> — длина волны 850 nm с регулировкой мощности</li>  <li><strong>Зум 5X оптический 8X цифровой</strong> — приближение объектов кнопками на корпусе</li>  <li><strong>AMOLED дисплей 1.28"</strong> — разрешение 416х416 с 5 уровнями яркости</li>  <li><strong>Крепление Wilcox L4G24</strong> — металлический адаптер DOVETAIL для монтажа на шлем</li>  <li><strong>Объектив 25 мм F/1.0</strong> — ручная фокусировка от 3 метров</li>  <li><strong>Встроенный фонарь 1 Вт</strong> — дополнительное освещение и режим стробоскопа</li>  <li><strong>Питание от 18650</strong> — возможность работы от внешнего USB Type-C</li>  </ul>  <span><strong>Характеристики</strong></span>  <ul>  <li><strong>Бренд:</strong> Nectronix</li>  <li><strong>Тип:</strong> Цифровые очки ночного видения</li>  <li><strong>Материал корпуса:</strong> ABS-пластик</li>  <li><strong>Объектив:</strong> 25 мм, F/1.0 Large aperture</li>  <li><strong>Дисплей:</strong> 1.28" AMOLED, 416х416 пикс</li>  <li><strong>Оптический зум:</strong> 5Х (фиксированный)</li>  <li><strong>Цифровой зум:</strong> 8Х (регулируемый)</li>  <li><strong>Дальность ИК подсветки:</strong> до 600 м (850 nm)</li>  <li><strong>Разрешение видео:</strong> 4К (3840X2160@30FPS)</li>  <li><strong>Разрешение фото:</strong> 40 Мп</li>  <li><strong>Карты памяти:</strong> Micro SD до 256 Гб</li>  <li><strong>Питание:</strong> АКБ 18650 или USB Type-C 5V</li>  </ul>  <span><strong>Для чего подходит</strong></span>  <ul>  <li>Для ночного наблюдения и ориентирования с креплением на шлем</li>  <li>Для записи фото и 4K видео в условиях полной темноты</li>  <li>Для патрулирования, мониторинга местности и охранных задач</li>  <li>Для использования в сумерках и днем в цветном режиме</li>  </ul><span><strong>Комплектация</strong></span><ul><li>Очки ночного видения Nectronix Z9157 – 1 шт.</li><li>Крепление на голову – 1 шт.</li><li>Металлическая черная крепь на шлем Wilcox L4G24 – 1 шт.</li><li>USB кабель – 1 шт.</li><li>Переходник с DOVETAIL интерфейсом для NVG крепления на шлем – 1 шт.</li><li>Ремешок для переноски – 1 шт</li><li>Аккумуляторная батарея 18650 – 1 шт.</li><li>Инструкция (англ.) – 1 шт.</li></ul>]]></description>
